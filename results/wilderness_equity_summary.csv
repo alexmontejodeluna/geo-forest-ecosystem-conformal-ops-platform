@@ -1,0 +1,5 @@
+wilderness_id,name,test_cells,rare_pct,roc_auc,raw_fpr_pct,raw_tpr_pct,mit_fpr_pct,mit_tpr_pct,equal_fpr_threshold
+1,Rawah,52101,3.4,0.8668,25.86,83.63,29.89,86.34,0.0304
+2,Neota,6023,7.24,0.9768,37.53,100.0,29.43,100.0,0.0607
+3,Comanche Peak,50649,16.03,0.9154,33.16,94.35,30.37,93.34,0.0463
+4,Cache la Poudre,7429,92.18,0.9109,100.0,100.0,32.01,91.9,0.8562

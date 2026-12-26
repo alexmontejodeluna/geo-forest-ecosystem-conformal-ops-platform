@@ -1,0 +1,7 @@
+services:
+  geo-forest-api:
+    build: .
+    container_name: geo-forest-ecosystem-conformal-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

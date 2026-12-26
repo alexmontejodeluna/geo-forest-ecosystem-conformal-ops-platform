@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp_pytest/
+*.egg-info/
+dist/
+build/
+data/raw/*.zip
+data/raw/*.csv
+data/raw/*.gz
+results/geo_forest_warehouse.sqlite
+.env

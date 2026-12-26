@@ -1,0 +1,23 @@
+{
+  "cell_ref": "CELL-36",
+  "features": {
+    "Elevation": 3801.0,
+    "Aspect": 5.0,
+    "Slope": 17.0,
+    "Horizontal_Distance_To_Hydrology": 1057.0,
+    "Vertical_Distance_To_Hydrology": 392.0,
+    "Horizontal_Distance_To_Roadways": 4726.0,
+    "Hillshade_9am": 195.0,
+    "Hillshade_Noon": 204.0,
+    "Hillshade_3pm": 143.0,
+    "Horizontal_Distance_To_Fire_Points": 2827.0,
+    "euclid_dist_hydro": 1127.3478,
+    "aspect_sin": 0.0872,
+    "aspect_cos": 0.9962,
+    "water_table_elev": 3409.0,
+    "hillshade_mean": 180.6667,
+    "hillshade_range_9_3": 52.0,
+    "road_fire_ratio": 0.5137,
+    "hydro_below_stream_flag": 0.0
+  }
+}
